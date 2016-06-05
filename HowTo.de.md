@@ -93,5 +93,5 @@ OK klicken.<br/>
 
 <H4>1.5.6 Test Run Application &quot;SAP Design Studio&quot;</H4>
 Klicke auf das Run Symbol um Design Studio SDK LOCAL mode jetzt zu starten .<br/><img src="./images/RunConfigurations15.png" alt="RunConfigurations15.png"/><br/> und um zu sehen das es funktioniert.<br/>
-Wenn Design Studio gestartet ist, reicht das schon. Beende Design Studio auch wenn es schwer f&auml;llt.<br/>
+Wenn Design Studio gestartet ist, reicht das schon.<br/>
 Herzliche Gl&uuml;ckw&uuml;nsche. Die Vorbereitungen der Entwicklungsumgebung sind beendet, Eclipse und Design Studio arbeiten zusammen.<br/>
