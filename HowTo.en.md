@@ -31,7 +31,7 @@ If SAP Design Studio is installed with either the default settings or with the s
 To know what has to be done step by step more in 1.5.2.<br/>
 
 <H4>1.5.1 Quick Setup</H4>
-To speed up configuration settings go on <a href="https://github.com/jearn/BIAPP-SDK-Extension">github.com/jearn/BIAPP-SDK-Extension</a>, download the content of the repository as zip file .<br/><img src="./images/turboConfiguration1.png" alt="turboConfiguration1.png"/><br/> and unzip in any directory.<br/><img src="./images/turboConfiguration1.png" alt="turboConfiguration1.png"/><br/>
+To speed up configuration settings download the content of this repository as zip file.<br/><img src="./images/turboConfiguration1.png" alt="turboConfiguration1.png"/><br/> and unzip in any directory.<br/><img src="./images/turboConfiguration1.png" alt="turboConfiguration1.png"/><br/>
 In eclipse select Import->Import&hellip; .<br/><img src="./images/turboConfiguration3.png" alt="turboConfiguration3.png"/><br/> and General->Existings Projects into Workspace .<br/><img src="./images/turboConfiguration4.png" alt="turboConfiguration4.png"/><br/> and click next.<br/>
 Select the directory where the contents of the zip file of the repository has been unpacked.<br/><img src="./images/turboConfiguration5.png" alt="turboConfiguration5.png"/><br/>
 Select BIAPP-SDK-Extension and click finish.<br/>
