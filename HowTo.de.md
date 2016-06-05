@@ -29,7 +29,7 @@ Sofern SAP DesignStudio entweder mit den Standardeinstellungen oder mit den bisl
 Um zu wissen was Schritt f&uuml;r Schritt gemacht werden muss bei 1.5.2 weiterlesen.<br/>
 
 <H4>1.5.1 Schnellkonfiguration</H4>
-Um Konfigurationseinstellungen zu beschleunigen, auf <a href="https://github.com/jearn/BIAPP-SDK-Extension">github.com/jearn/BIAPP-SDK-Extension</a> gehen, den Inhalt des Repositories als Zip - Datei herunterladen.<br/><img src="./images/turboConfiguration1.png" alt="turboConfiguration1.png"/><br/> and in ein Verzeichnis entpacken.<br/><img src="./images/turboConfiguration1.png" alt="turboConfiguration1.png"/><br/>
+Um Konfigurationseinstellungen zu beschleunigen, den Inhalt dieses Repositories als Zip - Datei herunterladen.<br/><img src="./images/turboConfiguration1.png" alt="turboConfiguration1.png"/><br/> and in ein Verzeichnis entpacken.<br/><img src="./images/turboConfiguration2.png" alt="turboConfiguration2.png"/><br/>
 In Eclipse Import->Import&hellip; ausw&auml;hlen.<br/><img src="./images/turboConfiguration3.png" alt="turboConfiguration3.png"/><br/> General->Existings Projects into Workspace ausw&auml;hlen .<br/><img src="./images/turboConfiguration4.png" alt="turboConfiguration4.png"/><br/> und auf next klicken.<br/>
 Das Verzeichnis ausw&auml;hlen, indem der Inhalt der zip Datei des Repositories entpackt wurde.<br/><img src="./images/turboConfiguration5.png" alt="turboConfiguration5.png"/><br/> 
 BIAPP-SDK-Extension ausw&auml;hlen und auf finish klicken. Doppleklick auf das Projekt BIAPP-SDK-Extension um den Projekt Inhalt anzuzeigen.<br/><img src="./images/turboConfiguration6.png" alt="turboConfiguration6.png"/><br/>
