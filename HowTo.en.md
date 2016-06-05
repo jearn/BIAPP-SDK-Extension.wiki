@@ -70,7 +70,7 @@ Open in Eclipse the &quot;Window\preferences&quot; .<br/><img src="./images/Ecli
 In the search box enter &quot;xml&quot;, then click XML Catalog and click &quot;User Specified Entries&quot;.<br/><img src="./images/xmlConfiguration1.png" alt="xmlConfiguration1.png"/><br/>
 Click on &quot;Add&hellip;&quot; to create a new Entry. Either click on &quot;Workspace&hellip;&quot;,<br/><img src="./images/xmlConfiguration2.png" alt="xmlConfiguration2.png"/><br/>
 select the sdk.xsd file from project BIAPP-SDK-Extension and click OK.<br/><img src="./images/xmlConfiguration3.png" alt="xmlConfiguration3.png"/><br/>
-Or enter BIAPP-SDK-Extension/sdk.xsd in location. Next select Schema Location as &quot;Key type&quot;. In &quot;Key&quot; field should now be automatically http://www.sap.com/bi/zen/sdk, otherwise enter it.<br/><img src="./images/xmlConfiguration4.png" alt="xmlConfiguration4.png"/><br/>
+Or enter BIAPP-SDK-Extension/sdk.xsd in location. Next select Namespace Name as &quot;Key type&quot;. In &quot;Key&quot; field should now be automatically http://www.sap.com/bi/zen/sdk, otherwise enter it.<br/><img src="./images/xmlConfiguration4.png" alt="xmlConfiguration4.png"/><br/>
 Click OK. Below &quot;User Specified Entries&quot; is now a new Entry http://www.sap.com/bi/zen/sdk included.<br/><img src="./images/xmlConfiguration5.png" alt="xmlConfiguration5.png"/><br/>
 Leave with OK the preferences.<br/>
 
