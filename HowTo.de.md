@@ -70,7 +70,17 @@ Oder im Feld &quot;Location&quot; BIAPP-SDK-Extension/sdk.xsd eingeben. Danach u
 OK klicken. Unter &quot;User Specified Entries&quot; ist nun der neue Eintrag http://www.sap.com/bi/zen/sdk enthalten.<br/><img src="./images/xmlConfiguration5.png" alt="xmlConfiguration5.png"/><br/>
 Mit OK die preferences verlassen.<br/>
 
-<H4>1.5.5 Erstellen der Run Application &quot;SAP Design Studio&quot;</H4>
+<H4>1.5.5 User Libraries Configuration</H4>
+In Eclipse die &quot;Window\preferences&quot; &ouml;ffnen .<br/><img src="./images/Eclipse.preferences.png" alt="Eclipse.preferences.png"/><br/>
+Im Suchfeld &quot;User&quot; eingeben, dann auf User Libraries unterhalb Java Build path klicken.<br/><img src="./images/UserLibraryDesignStudio1.png" alt="UserLibraryDesignStudio1.png"/><br/>
+Auf &quot;New&hellip;&quot; klicken um ein neuen Eintrag anzulegen. Im Dialog DesignStudio eingeben.<br/><img src="./images/UserLibraryDesignStudio2.png" alt="UserLibraryDesignStudio2.png"/><br/>
+OK klicken.<br/>
+Auf &quot;Add External JARs&hellip;&quot; klicken.<br/><img src="./images/UserLibraryDesignStudio3.png" alt="UserLibraryDesignStudio3.png"/><br/>
+D:\eclipse\DesignStudio\plugins eingeben und alle Dateien selektieren.<br/><img src="./images/UserLibraryDesignStudio4.png" alt="UserLibraryDesignStudio4.png"/><br/>
+OK klicken.<br/><img src="./images/UserLibraryDesignStudio5.png" alt="UserLibraryDesignStudio5.png"/><br/>
+Mit OK die preferences verlassen.<br/>
+
+<H4>1.5.6 Erstellen der Run Application &quot;SAP Design Studio&quot;</H4>
 Die Run configurations&hellip; &ouml;ffnen .<br/><img src="./images/RunConfigurations1.png" alt="RunConfigurations1.png"/><br/>
 Auswahl von Eclipse application und New .<br/><img src="./images/RunConfigurations2.png" alt="RunConfigurations2.png"/><br/>
 &Auml;ndern von New_configuration in Design Studio SDK LOCAL mode .<br/><img src="./images/RunConfigurations3.png" alt="RunConfigurations3.png"/><br/>
@@ -91,7 +101,7 @@ OK klicken.<br/>
 Wenn mehr als ein Eintrag gew&auml;hlt wurde, den Eintrag Design Studio SDK LOCAL mode mit up auf die 1. Position verschieben.<br/><img src="./images/RunConfigurations14.png" alt="RunConfigurations14.png"/><br/>
 OK klicken.<br/>
 
-<H4>1.5.6 Test Run Application &quot;SAP Design Studio&quot;</H4>
+<H4>1.5.7 Test Run Application &quot;SAP Design Studio&quot;</H4>
 Klicke auf das Run Symbol um Design Studio SDK LOCAL mode jetzt zu starten .<br/><img src="./images/RunConfigurations15.png" alt="RunConfigurations15.png"/><br/> und um zu sehen das es funktioniert.<br/>
 Wenn Design Studio gestartet ist, reicht das schon.<br/>
 Herzliche Gl&uuml;ckw&uuml;nsche. Die Vorbereitungen der Entwicklungsumgebung sind beendet, Eclipse und Design Studio arbeiten zusammen.<br/>
