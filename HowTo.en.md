@@ -80,7 +80,8 @@ In the search box enter &quot;User&quot;, then click User Libraries below Java B
 Click on &quot;New&hellip;&quot; to create a new Entry. Enter DesignStudio into Dialog.<br/><img src="./images/UserLibraryDesignStudio2.png" alt="UserLibraryDesignStudio2.png"/><br/>
 Click OK.<br/>
 Click &quot;Add External JARs&hellip;&quot;.<br/><img src="./images/UserLibraryDesignStudio3.png" alt="UserLibraryDesignStudio3.png"/><br/>
-Enter D:\eclipse\DesignStudio\plugins and select all files.<br/><img src="./images/UserLibraryDesignStudio4.png" alt="UserLibraryDesignStudio4.png"/><br/>
+Plugins directory from Design Studio should be opened, otherwise open it eg &quot;D:\eclipse\DesignStudio\plugins&quot;.
+Select all files.<br/><img src="./images/UserLibraryDesignStudio4.png" alt="UserLibraryDesignStudio4.png"/><br/>
 Click Open.<br/><img src="./images/UserLibraryDesignStudio5.png" alt="UserLibraryDesignStudio5.png"/><br/>
 Leave with OK the preferences.<br/>
 
