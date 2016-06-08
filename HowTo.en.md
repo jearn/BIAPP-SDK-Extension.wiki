@@ -45,7 +45,7 @@ If target design studio is without error, continue with 1.5.4, otherwise delete 
 
 <H4>1.5.2 Create a General Project BIAPP-SDK-Extension</H4>
 Open in the &quot;Project Explorer&ldquo; view of Eclipse the Dialog New-&gt;Project .<br/><img src="./images/CreateNewProject1.png" alt="CreateNewProject1.png"/><br/> Select General-&gt;Project .<br/><img src="./images/CreateNewProject2.png" alt="CreateNewProject2.png"/><br/> and click Next. Enter the project name BIAPP-SDK-Extension and click finish.<br/>
-Change in the Explorer and open the installation directory of Design Studio and open its subfolder plugins for eg &quot;D:\eclipse\Design Studio\plugins&quot;.
+Change in the Explorer and open the installation directory of Design Studio and open its subfolder plugins for eg &quot;D:\eclipse\DesignStudio\plugins&quot;.
 Use 7-Zip or an alternative tool to open the file com.sap.ip.bi.zen.rt.components.sdk_16.0.5.jar (16.0.5 depends on the design studio version used, or search after com.sap. ip.bi.zen.rt.components.sdk * .jar). 
 Open the doc directory and copy the file sdk.xsd .<br/><img src="./images/7-zip.sdk.xsd.png" alt="7-zip.sdk.xsd.png"/><br/> in the project directory e.g. &quot;E:\BOAD16\SDK\BIAPP-SDK-Extension&quot;.<br/>
 In Eclipse update project BIAPP-SDK-Extension with option refresh .<br/><img src="./images/Eclipse.refresh.png" alt="Eclipse.refresh.png"/><br/> and doubleclick on project BIAPP-SDK-Extension to show project content .<br/><img src="./images/Eclipse.sdk.xsd.png" alt="Eclipse.sdk.xsd.png"/><br/>
