@@ -1,6 +1,7 @@
 <H1>Entwickeln einer SAP-Design Studio SDK-Erweiterung</H1>
 
 <H2>1. Vorbereitung der Entwicklungsumgebung</H2>
+Dies ist der 1. Teil &quot;BIAPP-SDK-Extension&quot; der Reihe &quot;Entwickeln einer SAP-Design Studio SDK-Erweiterung&quot;.
 
 <H3>1.1 Voraussetzungen, die hier nicht beschrieben sind</H3>
 Voraussetzungen zur Verwendung von SAP Design Studio, die nicht Teil dieser Anleitung sind, sind (nicht ausschlie&szlig;lich) zum Beispiel:<br/>
@@ -64,16 +65,16 @@ W&auml;hle designstudio - /BIAPP-SDK-Extension/target.Develop/designstudio.targe
 <H4>1.5.4 XML Konfiguration</H4>
 In Eclipse die &quot;Window\preferences&quot; &ouml;ffnen .<br/><img src="./images/Eclipse.preferences.png" alt="Eclipse.preferences.png"/><br/>
 Im Suchfeld &quot;xml&quot; eingeben, dann auf XML Catalog klicken und &quot;User Specified Entries&quot; klicken.<br/><img src="./images/xmlConfiguration1.png" alt="xmlConfiguration1.png"/><br/>
-Auf &quot;Add&hellip;&quot; klicken um ein neuen Eintrag anzulegen. Entweder auf &quot;Workspace&hellip;&quot; klicken<br/>,<img src="./images/xmlConfiguration2.png" alt="xmlConfiguration2.png"/><br/>
+Auf &quot;Add&hellip;&quot; klicken um einen neuen Eintrag anzulegen. Entweder auf &quot;Workspace&hellip;&quot; klicken<br/>,<img src="./images/xmlConfiguration2.png" alt="xmlConfiguration2.png"/><br/>
 im Projekt BIAPP-SDK-Extension die sdk.xsd ausw&auml;hlen und mit OK best&auml;tigen.<br/><img src="./images/xmlConfiguration3.png" alt="xmlConfiguration3.png"/><br/>
 Oder im Feld &quot;Location&quot; BIAPP-SDK-Extension/sdk.xsd eingeben. Danach unter &quot;Key type&quot; Namespace Name ausw&auml;hlen. Unter Key sollte nun automatisch http://www.sap.com/bi/zen/sdk stehen, andernfalls eingeben.<br/><img src="./images/xmlConfiguration4.png" alt="xmlConfiguration4.png"/><br/>
 OK klicken. Unter &quot;User Specified Entries&quot; ist nun der neue Eintrag http://www.sap.com/bi/zen/sdk enthalten.<br/><img src="./images/xmlConfiguration5.png" alt="xmlConfiguration5.png"/><br/>
 Mit OK die preferences verlassen.<br/>
 
-<H4>1.5.5 User Libraries Configuration</H4>
+<H4>1.5.5 User Libraries Konfiguration</H4>
 In Eclipse die &quot;Window\preferences&quot; &ouml;ffnen .<br/><img src="./images/Eclipse.preferences.png" alt="Eclipse.preferences.png"/><br/>
 Im Suchfeld &quot;User&quot; eingeben, dann auf User Libraries unterhalb Java Build path klicken.<br/><img src="./images/UserLibraryDesignStudio1.png" alt="UserLibraryDesignStudio1.png"/><br/>
-Auf &quot;New&hellip;&quot; klicken um ein neuen Eintrag anzulegen. Im Dialog DesignStudio eingeben.<br/><img src="./images/UserLibraryDesignStudio2.png" alt="UserLibraryDesignStudio2.png"/><br/>
+Auf &quot;New&hellip;&quot; klicken um einen neuen Eintrag anzulegen. Im Dialog DesignStudio eingeben.<br/><img src="./images/UserLibraryDesignStudio2.png" alt="UserLibraryDesignStudio2.png"/><br/>
 OK klicken.<br/>
 Auf &quot;Add External JARs&hellip;&quot; klicken.<br/><img src="./images/UserLibraryDesignStudio3.png" alt="UserLibraryDesignStudio3.png"/><br/>
 Das plugins-Verzeichnis von Design Studio sollte angezeigt werden, andernfalls &ouml;ffnen z.B. &quot;D:\eclipse\DesignStudio\plugins&quot;.
@@ -81,7 +82,18 @@ Alle Dateien selektieren.<br/><img src="./images/UserLibraryDesignStudio4.png" a
 OK klicken.<br/><img src="./images/UserLibraryDesignStudio5.png" alt="UserLibraryDesignStudio5.png"/><br/>
 Mit OK die preferences verlassen.<br/>
 
-<H4>1.5.6 Erstellen der Run Application &quot;SAP Design Studio&quot;</H4>
+<H4>1.5.6 InstalledJRE Konfiguration</H4>
+In Eclipse die &quot;Window\preferences&quot; &ouml;ffnen .<br/><img src="./images/Eclipse.preferences.png" alt="Eclipse.preferences.png"/><br/>
+Im Suchfeld &quot;Installed&quot; eingeben, dann auf Installed JREs unterhalb Java klicken.<br/><img src="./images/InstalledJRE1.png" alt="InstalledJRE1.png"/><br/>
+Auf &quot;Add&hellip;&quot; klicken um einen neuen Eintrag anzulegen. Standard VM selektieren und Next klicken.<br/><img src="./images/InstalledJRE2.png" alt="InstalledJRE2.png"/><br/>
+Auf &quot;Directory&hellip;&quot; klicken.<br/><img src="./images/InstalledJRE3.png" alt="InstalledJRE3.png"/><br/>
+In das Installationsverzeichnis von Design Studio z.B. &quot;D:\eclipse\DesignStudio&quot; navigieren.
+Den Unterordner jre selektieren und OK klicken.<br/><img src="./images/InstalledJRE4.png" alt="InstalledJRE4.png"/><br/>
+Als JRE name DesignStudio eingeben.<br/><img src="./images/InstalledJRE5.png" alt="InstalledJRE5.png"/><br/>
+Finish klicken.<br/>
+Mit OK die preferences verlassen.<br/>
+
+<H4>1.5.7 Erstellen der Run Application &quot;SAP Design Studio&quot;</H4>
 Die Run configurations&hellip; &ouml;ffnen .<br/><img src="./images/RunConfigurations1.png" alt="RunConfigurations1.png"/><br/>
 Auswahl von Eclipse application und New .<br/><img src="./images/RunConfigurations2.png" alt="RunConfigurations2.png"/><br/>
 &Auml;ndern von New_configuration in Design Studio SDK LOCAL mode .<br/><img src="./images/RunConfigurations3.png" alt="RunConfigurations3.png"/><br/>
@@ -102,7 +114,7 @@ OK klicken.<br/>
 Wenn mehr als ein Eintrag gew&auml;hlt wurde, den Eintrag Design Studio SDK LOCAL mode mit up auf die 1. Position verschieben.<br/><img src="./images/RunConfigurations14.png" alt="RunConfigurations14.png"/><br/>
 OK klicken.<br/>
 
-<H4>1.5.7 Test Run Application &quot;SAP Design Studio&quot;</H4>
+<H4>1.5.8 Test Run Application &quot;SAP Design Studio&quot;</H4>
 Klicke auf das Run Symbol um Design Studio SDK LOCAL mode jetzt zu starten .<br/><img src="./images/RunConfigurations15.png" alt="RunConfigurations15.png"/><br/> und um zu sehen das es funktioniert.<br/>
 Wenn Design Studio gestartet ist, reicht das schon.<br/>
 Herzliche Gl&uuml;ckw&uuml;nsche. Die Vorbereitungen der Entwicklungsumgebung sind beendet, Eclipse und Design Studio arbeiten zusammen.<br/>
