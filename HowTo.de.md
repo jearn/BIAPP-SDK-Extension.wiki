@@ -8,16 +8,16 @@ Voraussetzungen zur Verwendung von SAP Design Studio, die nicht Teil dieser Anle
 - BIPLATFORM, HANA oder NETWEAVER zur Ausf&uuml;hrung einer Design-Studio-Anwendung<br/>
 - ein Datenquelle &hellip;<br/>
 - eine lokal installierte SAP GUI<br/>
-- Hardware mit einem Betriebssystem, die f&uuml;r die Entwicklung mit SAP Design Studio geeignet sind<br/>
+- Hardware und ein Window Betriebssystem, die f&uuml;r die Entwicklung mit SAP Design Studio geeignet sind<br/>
 - 7-Zip oder ein alternatives Tool zum entpacken von Zip-Dateien<br/>
 Ist das alles vorhanden? Dann lasst uns beginnen.<br/>
 
 <H3>1.2 Installation von SAP Design Studio 1.6 oder neuer</H3>
-Installation vom SAP Medium z.B. &quot;WINDOWS_X64\DS_CLIENT00_0.EXE&quot; starten und den Anweisungen folgen.<br/>
+Installation vom SAP Medium f&uuml;r das entsprechende Windows Betriebssystem z.B. &quot;WINDOWS_X64\DS_CLIENT00_0.EXE&quot; starten und den Anweisungen folgen.<br/>
 In dieser Anleitung wird Design Studio 1.6 (16.0.5) nach &quot;D:\eclipse\DesignStudio&quot; installiert.<br/>
 
 <H3>1.3 Installation von Eclipse Mars oder neuer</H3>
-Eclipse von eclipse.org f&uuml;r das entsprechende Betriebssystem herunterladen. Ich bevorzuge die <a href="http://www.eclipse.org/downloads/">neueste</a> Eclipse IDE for Java EE Developers. Die heruntergeladene zip Datei einfach dort entpacken, wo Eclipse ausgef&uuml;hrt werden soll. In dieser Anleitung wird Eclipse Mars nach &quot;D:\eclipse\SAPBOAD16SDK&quot; entpackt. Alternative gibt es auch den Eclipse Installer.<br/>
+Eclipse von eclipse.org f&uuml;r das entsprechende Windows Betriebssystem herunterladen. Ich bevorzuge die <a href="http://www.eclipse.org/downloads/">neueste</a> Eclipse IDE for Java EE Developers. Die heruntergeladene zip Datei einfach dort entpacken, wo Eclipse ausgef&uuml;hrt werden soll. In dieser Anleitung wird Eclipse Mars nach &quot;D:\eclipse\SAPBOAD16SDK&quot; entpackt. Alternative gibt es auch den Eclipse Installer.<br/>
 
 <H3>1.4 Installation von Java 1.7 oder neuer</H3>
 Das Java JDK von oracle.com herunterladen. Ben&ouml;tigt wird mindetsens Java 1.7. Ich bevorzuge die Offline Installation und die <a href="http://www.oracle.com/technetwork/java/javase/downloads/index.html">neueste verf&uuml;gbare Version</a> (derzeit Java Platform (JDK) 8u91 / 8u92).<br/>

@@ -8,17 +8,17 @@ Conditions for use of SAP Design Studio that are not part of this manual, are (n
 - BIPLATFORM, HANA, or NETWEAVER to execute a Design Studio Application<br/>
 - A Data Source &hellip;<br/>
 - A locally-installed SAP GUI<br/>
-- Hardware with an operating system that are suitable for development with SAP Design Studio<br/>
+- Hardware and a Windows operating system, that are suitable for development with SAP Design Studio<br/>
 - 7-Zip or an alternative tool to unpack zip files<br/>
 <br/>
 Is that all there? Then let's begin.<br/>
 
 <H3>1.2 Install SAP Design Studio 1.6 or later</H3>
-Start Installation from SAP media eg &quot;WINDOWS_X64\DS_CLIENT00_0.EXE&quot; and follow the instructions.<br/>
+Start Installation from SAP media for the appropriate Windows operating system eg &quot;WINDOWS_X64\DS_CLIENT00_0.EXE&quot; and follow the instructions.<br/>
 This Guide Design Studio 1.6 (16.0.5) is installed to location &quot;D:\eclipse\DesignStudio&quot;. <br/>
 
 <H3>1.3 Install Eclipse Mars or later</H3>
-Download Eclipse from eclipse.org for the appropriate operating system. I prefer the <a href="http://www.eclipse.org/downloads/">latest</a> Eclipse IDE for Java EE Developers. Unzip the downloaded zip file just where Eclipse is to be executed. This guide Eclipse Mars is location &quot;D:\eclipse\SAPBOAD16SDK&quot; unpacked. Alternatively, there is also the Eclipse Installer.<br/>
+Download Eclipse from eclipse.org for the appropriate Windows operating system. I prefer the <a href="http://www.eclipse.org/downloads/">latest</a> Eclipse IDE for Java EE Developers. Unzip the downloaded zip file just where Eclipse is to be executed. This guide Eclipse Mars is location &quot;D:\eclipse\SAPBOAD16SDK&quot; unpacked. Alternatively, there is also the Eclipse Installer.<br/>
 
 <H3>1.4 Install Java 1.7 or later</H3>
 Download the Java JDK from oracle.com. What is needed is at least Java 1.7. I prefer the Offline Installation and the
