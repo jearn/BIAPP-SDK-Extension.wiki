@@ -15,6 +15,7 @@ Ist das alles vorhanden? Dann lasst uns beginnen.<br/>
 <H3>1.2 Installation von SAP Design Studio 1.6 oder neuer</H3>
 Installation vom SAP Medium f&uuml;r das entsprechende Windows Betriebssystem z.B. &quot;WINDOWS_X64\DS_CLIENT00_0.EXE&quot; starten und den Anweisungen folgen.<br/>
 In dieser Anleitung wird Design Studio 1.6 (16.0.5) nach &quot;D:\eclipse\DesignStudio&quot; installiert.<br/>
+Gemäß der SAP Design Studio Roadmap plant SAP eine große Produktänderung und ein Rebranding zu SAP Lumira Studio. Diese Anleitung wird so schnell wie möglich für SAP Lumira Studio aktualisiert.<br/>
 
 <H3>1.3 Installation von Eclipse Mars oder neuer</H3>
 Eclipse von eclipse.org f&uuml;r das entsprechende Windows Betriebssystem herunterladen. Ich bevorzuge die <a href="http://www.eclipse.org/downloads/">neueste</a> Eclipse IDE for Java EE Developers. Die heruntergeladene zip Datei einfach dort entpacken, wo Eclipse ausgef&uuml;hrt werden soll. In dieser Anleitung wird Eclipse Mars nach &quot;D:\eclipse\SAPBOAD16SDK&quot; entpackt. Alternative gibt es auch den Eclipse Installer.<br/>
