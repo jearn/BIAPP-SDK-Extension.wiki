@@ -15,6 +15,7 @@ Ist das alles vorhanden? Dann lasst uns beginnen.<br/>
 <H3>1.2 Installation von SAP Design Studio 1.6 oder neuer</H3>
 Installation vom SAP Medium f&uuml;r das entsprechende Windows Betriebssystem z.B. &quot;WINDOWS_X64\DS_CLIENT00_0.EXE&quot; starten und den Anweisungen folgen.<br/>
 In dieser Anleitung wird Design Studio 1.6 (16.0.5) nach &quot;D:\eclipse\DesignStudio&quot; installiert.<br/>
+Die Anleitung ist ebenso g&uuml;ltig für die Design Studio Versionen 1.6 SP 1 und SP2 (einschließlich 16.2.1).<br/>
 Gemäß der SAP Design Studio Roadmap plant SAP eine große Produktänderung und ein Rebranding zu SAP Lumira Studio. Diese Anleitung wird so schnell wie möglich für SAP Lumira Studio aktualisiert.<br/>
 
 <H3>1.3 Installation von Eclipse Mars oder neuer</H3>
